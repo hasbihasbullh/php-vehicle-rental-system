@@ -1,0 +1,32 @@
+# Environment & Local Config
+.env
+.env.local
+.env.*.local
+
+# PHP / Composer (if added later)
+/vendor/
+composer.phar
+*.log
+error_log
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Temporary / Cache Files
+*.tmp
+*.bak
+*.cache
+
+# Uploaded Vehicle Images
+public/uploads/vehicles/*
+!public/uploads/vehicles/.gitkeep
