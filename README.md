@@ -320,7 +320,5 @@ erDiagram
 
 - **Learning Reference / Referensi Alur Belajar**:  
   [Project Sederhana OOP PHP/MySQL tentang Penyewaan Kendaraan — Jurnalistik Agun](https://jurnalistik.agun.my.id/project-sederhana-oop-phpmysql-tentang-penyewaan-kendaraan/)
-- **Enhancements in this Repository / Pengembangan pada Versi Ini**:
-  - Full English database schema (`db_vehicle_rental`) & OOP codebase while preserving Inheritance, Method Overriding, Polymorphism, and Factory Pattern.
-  - Bilingual UI (**Indonesian default & English `ID | EN`**, 315 translation keys) with localized WIB dates.
-  - Modern **shadcn/ui-styled** dashboard, multi-image vehicle gallery (`vehicle_images`), full CRUD (*Vehicles + Maintenance*, *Customers*), printable receipts, formal A4 Landscape reports, live OOP simulator, CSRF protection, and CSV export.
+- **Changelog & Releases / Catatan Rilis**:  
+  [Releases](https://github.com/hasbihasbullh/php-vehicle-rental-system/releases)
